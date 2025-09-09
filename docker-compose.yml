@@ -1,0 +1,12 @@
+services:
+  front:
+    build: ./front
+    ports:
+      - "3000:3000"
+    depends_on:
+      - back   # 這裡要跟下面的 service 名稱一樣
+
+  back:
+    build: ./back
+    ports:
+      - "3005:3005"

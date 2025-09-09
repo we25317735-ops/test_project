@@ -1,0 +1,16 @@
+{
+  "name": "my-project",
+  "private": true,
+  "workspaces": [
+    "front",
+    "back"
+  ],
+  "scripts": {
+    "dev:front": "npm --workspace front run dev", 
+    "dev:back": "npm --workspace back run start",
+    "dev": "concurrently \"npm run dev:front\" \"npm run dev:back\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
